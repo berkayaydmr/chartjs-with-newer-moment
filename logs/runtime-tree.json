@@ -1,0 +1,16 @@
+{
+  "version": "2.9.4",
+  "name": "chart.js",
+  "dependencies": {
+    "chartjs-color": {
+      "version": "2.4.1",
+      "resolved": "https://registry.npmjs.org/chartjs-color/-/chartjs-color-2.4.1.tgz",
+      "overridden": false
+    },
+    "moment": {
+      "version": "2.31.0",
+      "resolved": "https://registry.npmjs.org/moment/-/moment-2.31.0.tgz",
+      "overridden": false
+    }
+  }
+}

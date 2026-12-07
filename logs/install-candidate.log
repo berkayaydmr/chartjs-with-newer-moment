@@ -1,0 +1,15 @@
+
+changed 1 package, and audited 1488 packages in 3s
+
+138 vulnerabilities (5 low, 47 moderate, 61 high, 25 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues possible (including breaking changes), run:
+  npm audit fix --force
+
+Some issues need review, and may require choosing
+a different dependency.
+
+Run `npm audit` for details.

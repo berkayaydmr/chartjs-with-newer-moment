@@ -1,0 +1,107 @@
+{
+  "bundle": "baseline/Chart.bundle.js",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "results": [
+    {
+      "name": "bundled adapter and no external moment",
+      "pass": true
+    },
+    {
+      "name": "parse/format roundtrip",
+      "pass": true
+    },
+    {
+      "name": "invalid date and non leap year",
+      "pass": true
+    },
+    {
+      "name": "add/diff leap day",
+      "pass": true
+    },
+    {
+      "name": "startOf/endOf",
+      "pass": true
+    },
+    {
+      "name": "ISO week",
+      "pass": true
+    },
+    {
+      "name": "prototype pollution regression",
+      "pass": true
+    },
+    {
+      "name": "default English locale preserved",
+      "pass": true
+    },
+    {
+      "name": "Turkish locale",
+      "pass": false,
+      "error": "Error: \"29 February 2024 Thursday\" !== \"29 Şubat 2024 Perşembe\"\n    at equal (http://127.0.0.1:8765/tests/browser.js:5:36)\n    at http://127.0.0.1:8765/tests/browser.js:17:35\n    at check (http://127.0.0.1:8765/tests/browser.js:4:30)\n    at http://127.0.0.1:8765/tests/browser.js:17:1\n    at http://127.0.0.1:8765/tests/browser.js:37:3"
+    },
+    {
+      "name": "line render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "bar render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "horizontalBar render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "pie render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "doughnut render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "polarArea render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "radar render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "scatter render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "bubble render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "time axis render, Turkish ticks and tooltip",
+      "pass": false,
+      "error": "Error: Turkish tick missing\n    at http://127.0.0.1:8765/tests/browser.js:31:164\n    at check (http://127.0.0.1:8765/tests/browser.js:4:30)\n    at http://127.0.0.1:8765/tests/browser.js:29:1\n    at http://127.0.0.1:8765/tests/browser.js:37:3"
+    }
+  ],
+  "observations": {
+    "legacy": false,
+    "moment": true,
+    "locale": "en",
+    "turkish": "29 February 2024 Thursday",
+    "cssDefault": true,
+    "csp": [
+      {
+        "directive": "style-src-elem",
+        "blockedURI": "inline",
+        "sourceFile": "http://127.0.0.1:8765/baseline/Chart.bundle.js",
+        "lineNumber": 7720,
+        "sample": ""
+      },
+      {
+        "directive": "style-src-elem",
+        "blockedURI": "inline",
+        "sourceFile": "",
+        "lineNumber": 2,
+        "sample": ""
+      }
+    ]
+  }
+}

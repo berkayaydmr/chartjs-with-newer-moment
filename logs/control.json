@@ -1,0 +1,15 @@
+{
+  "bundle": "control",
+  "observations": {
+    "csp": [
+      {
+        "directive": "style-src-elem",
+        "blockedURI": "inline",
+        "sourceFile": "",
+        "lineNumber": 2,
+        "sample": ""
+      }
+    ]
+  },
+  "results": []
+}

@@ -1,0 +1,63 @@
+{
+  "baselineFailures": [
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.bar auto /base/test/fixtures/controller.bar/horizontal-borders.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.bubble auto /base/test/fixtures/controller.bubble/point-style.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/fill/order-default.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/fill/order.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/fill/scriptable.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/point-style.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/stacking/order-default.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/stacking/order-specified.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/point-style-cross-rot.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/point-style-rect-rot.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/point-style-star.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/rotation.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-bottom-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-left-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-left-end-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-left-start-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-right-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-right-end-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-right-start-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-top-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Test the radial linear scale auto /base/test/fixtures/scale.radialLinear/anglelines-disable.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Test the radial linear scale auto /base/test/fixtures/scale.radialLinear/gridlines-no-z.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Test the radial linear scale auto /base/test/fixtures/scale.radialLinear/gridlines-z.json FAILED"
+  ],
+  "candidateFailures": [
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.bar auto /base/test/fixtures/controller.bar/horizontal-borders.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.bubble auto /base/test/fixtures/controller.bubble/point-style.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/fill/order-default.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/fill/order.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/fill/scriptable.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/point-style.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/stacking/order-default.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.controllers.line auto /base/test/fixtures/controller.line/stacking/order-specified.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/point-style-cross-rot.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/point-style-rect-rot.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/point-style-star.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Chart.elements.Point auto /base/test/fixtures/element.point/rotation.js FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-bottom-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-left-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-left-end-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-left-start-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-right-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-right-end-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-right-start-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Legend block tests auto /base/test/fixtures/plugin.legend/legend-doughnut-top-center-mulitiline.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Test the radial linear scale auto /base/test/fixtures/scale.radialLinear/anglelines-disable.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Test the radial linear scale auto /base/test/fixtures/scale.radialLinear/gridlines-no-z.json FAILED",
+    "Chrome 158.0.0 (Mac OS X 10.15.7) Test the radial linear scale auto /base/test/fixtures/scale.radialLinear/gridlines-z.json FAILED"
+  ],
+  "newFailures": [],
+  "baseline": {
+    "passed": 1055,
+    "failed": 23,
+    "total": 1078
+  },
+  "candidate": {
+    "passed": 1055,
+    "failed": 23,
+    "total": 1078
+  }
+}

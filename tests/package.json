@@ -1,0 +1,8 @@
+{
+  "name": "chart-bundle-verification",
+  "private": true,
+  "devDependencies": {
+    "acorn": "8.15.0",
+    "playwright": "1.58.2"
+  }
+}

@@ -1,0 +1,1 @@
+window.violations=[];document.addEventListener('securitypolicyviolation',function(e){window.violations.push({directive:e.violatedDirective,blockedURI:e.blockedURI,sourceFile:e.sourceFile,lineNumber:e.lineNumber,sample:e.sample});});

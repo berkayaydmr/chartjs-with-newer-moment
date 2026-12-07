@@ -1,0 +1,98 @@
+{
+  "bundle": "source/dist/Chart.bundle.js",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "results": [
+    {
+      "name": "bundled adapter and no external moment",
+      "pass": true
+    },
+    {
+      "name": "parse/format roundtrip",
+      "pass": true
+    },
+    {
+      "name": "invalid date and non leap year",
+      "pass": true
+    },
+    {
+      "name": "add/diff leap day",
+      "pass": true
+    },
+    {
+      "name": "startOf/endOf",
+      "pass": true
+    },
+    {
+      "name": "ISO week",
+      "pass": true
+    },
+    {
+      "name": "prototype pollution regression",
+      "pass": true
+    },
+    {
+      "name": "default English locale preserved",
+      "pass": true
+    },
+    {
+      "name": "Turkish locale",
+      "pass": true
+    },
+    {
+      "name": "line render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "bar render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "horizontalBar render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "pie render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "doughnut render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "polarArea render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "radar render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "scatter render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "bubble render/update/tooltip/destroy",
+      "pass": true
+    },
+    {
+      "name": "time axis render, Turkish ticks and tooltip",
+      "pass": true
+    }
+  ],
+  "observations": {
+    "legacy": false,
+    "moment": true,
+    "locale": "en",
+    "turkish": "29 Şubat 2024 Perşembe",
+    "cssDefault": false,
+    "csp": [
+      {
+        "directive": "style-src-elem",
+        "blockedURI": "inline",
+        "sourceFile": "",
+        "lineNumber": 2,
+        "sample": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+setTimeout(function(){var report={bundle:'control',observations:{csp:window.violations},results:[]};document.getElementById('result').textContent=JSON.stringify(report,null,2);fetch('/result',{method:'POST',body:JSON.stringify(report)});},200);

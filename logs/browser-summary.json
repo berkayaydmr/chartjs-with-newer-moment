@@ -1,0 +1,187 @@
+[
+  {
+    "file": "logs/baseline_Chart_bundle_js.json",
+    "bundle": "baseline/Chart.bundle.js",
+    "passed": 17,
+    "failed": 2,
+    "observations": {
+      "legacy": false,
+      "moment": true,
+      "locale": "en",
+      "turkish": "29 February 2024 Thursday",
+      "cssDefault": false,
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  },
+  {
+    "file": "logs/baseline_Chart_bundle_js_cssDefault.json",
+    "bundle": "baseline/Chart.bundle.js",
+    "passed": 17,
+    "failed": 2,
+    "observations": {
+      "legacy": false,
+      "moment": true,
+      "locale": "en",
+      "turkish": "29 February 2024 Thursday",
+      "cssDefault": true,
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "http://127.0.0.1:8765/baseline/Chart.bundle.js",
+          "lineNumber": 7720,
+          "sample": ""
+        },
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  },
+  {
+    "file": "logs/baseline_Chart_bundle_min_js.json",
+    "bundle": "baseline/Chart.bundle.min.js",
+    "passed": 17,
+    "failed": 2,
+    "observations": {
+      "legacy": false,
+      "moment": true,
+      "locale": "en",
+      "turkish": "29 February 2024 Thursday",
+      "cssDefault": false,
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  },
+  {
+    "file": "logs/control.json",
+    "bundle": "control",
+    "passed": 0,
+    "failed": 0,
+    "observations": {
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  },
+  {
+    "file": "logs/source_dist_Chart_bundle_js.json",
+    "bundle": "source/dist/Chart.bundle.js",
+    "passed": 19,
+    "failed": 0,
+    "observations": {
+      "legacy": false,
+      "moment": true,
+      "locale": "en",
+      "turkish": "29 Şubat 2024 Perşembe",
+      "cssDefault": false,
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  },
+  {
+    "file": "logs/source_dist_Chart_bundle_js_cssDefault.json",
+    "bundle": "source/dist/Chart.bundle.js",
+    "passed": 19,
+    "failed": 0,
+    "observations": {
+      "legacy": false,
+      "moment": true,
+      "locale": "en",
+      "turkish": "29 Şubat 2024 Perşembe",
+      "cssDefault": true,
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "http://127.0.0.1:8765/source/dist/Chart.bundle.js",
+          "lineNumber": 13744,
+          "sample": ""
+        },
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  },
+  {
+    "file": "logs/source_dist_Chart_bundle_min_js.json",
+    "bundle": "source/dist/Chart.bundle.min.js",
+    "passed": 19,
+    "failed": 0,
+    "observations": {
+      "legacy": false,
+      "moment": true,
+      "locale": "en",
+      "turkish": "29 Şubat 2024 Perşembe",
+      "cssDefault": false,
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  },
+  {
+    "file": "logs/source_dist_Chart_bundle_min_js_legacy.json",
+    "bundle": "source/dist/Chart.bundle.min.js",
+    "passed": 19,
+    "failed": 0,
+    "observations": {
+      "legacy": true,
+      "moment": true,
+      "locale": "en",
+      "turkish": "29 Şubat 2024 Perşembe",
+      "cssDefault": false,
+      "csp": [
+        {
+          "directive": "style-src-elem",
+          "blockedURI": "inline",
+          "sourceFile": "",
+          "lineNumber": 2,
+          "sample": ""
+        }
+      ]
+    }
+  }
+]

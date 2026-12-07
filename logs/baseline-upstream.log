@@ -1,0 +1,15 @@
+(node:89934) Warning: Accessing non-existent property 'VERSION' of module exports inside circular dependency
+(Use `node --trace-warnings ...` to show where the warning was created)
+[91m07 12 2026 14:07:14.546:ERROR [launcher]: [39mCannot start ChromeHeadless
+	
+[91m07 12 2026 14:07:14.546:ERROR [launcher]: [39mChromeHeadless stdout: 
+[91m07 12 2026 14:07:14.546:ERROR [launcher]: [39mChromeHeadless stderr: 
+[91m07 12 2026 14:07:14.575:ERROR [launcher]: [39mCannot start ChromeHeadless
+	
+[91m07 12 2026 14:07:14.575:ERROR [launcher]: [39mChromeHeadless stdout: 
+[91m07 12 2026 14:07:14.575:ERROR [launcher]: [39mChromeHeadless stderr: 
+[91m07 12 2026 14:07:14.602:ERROR [launcher]: [39mCannot start ChromeHeadless
+	
+[91m07 12 2026 14:07:14.602:ERROR [launcher]: [39mChromeHeadless stdout: 
+[91m07 12 2026 14:07:14.602:ERROR [launcher]: [39mChromeHeadless stderr: 
+[91m07 12 2026 14:07:14.602:ERROR [launcher]: [39mChromeHeadless failed 2 times (cannot start). Giving up.

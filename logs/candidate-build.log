@@ -1,0 +1,16 @@
+[14:13:04] Working directory changed to ~/Desktop/VKB/ChatGPT/chartjs-with-newer-moment/source
+[14:13:05] Using gulpfile ~/Desktop/VKB/ChatGPT/chartjs-with-newer-moment/source/gulpfile.js
+[14:13:05] Starting 'build'...
+
+src/index.js → dist/Chart.js...
+created dist/Chart.js in 397ms
+
+src/index.js → dist/Chart.min.js...
+created dist/Chart.min.js in 870ms
+
+src/index.bundle.js → dist/Chart.bundle.js...
+created dist/Chart.bundle.js in 466ms
+
+src/index.bundle.js → dist/Chart.bundle.min.js...
+created dist/Chart.bundle.min.js in 1.2s
+[14:13:09] Finished 'build' after 3.53 s

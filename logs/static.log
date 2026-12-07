@@ -1,0 +1,2 @@
+Chart.bundle.js: ES5 parse, no eval/Function, missing modern APIs, embedded version and Turkish date PASS
+Chart.bundle.min.js: ES5 parse, no eval/Function, missing modern APIs, embedded version and Turkish date PASS

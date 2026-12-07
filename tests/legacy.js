@@ -1,0 +1,1 @@
+window.legacyMode=true; window.savedPromise=window.Promise; window.Promise=undefined; window.Map=undefined; window.Set=undefined; window.WeakMap=undefined; window.Symbol=undefined; Object.assign=undefined; Array.from=undefined; Array.prototype.find=undefined; String.prototype.includes=undefined;
